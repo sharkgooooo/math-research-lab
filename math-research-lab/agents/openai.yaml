@@ -1,0 +1,4 @@
+interface:
+  display_name: "微型数学科研实验室"
+  short_description: "从修改假设到独立证明，逐步审查猜想、反例与文献依据，保留可恢复的研究记录"
+  default_prompt: "用 $math-research-lab 开展一次假设破坏实验，按 L1 审查我的第一步。"
